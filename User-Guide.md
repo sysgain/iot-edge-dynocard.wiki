@@ -1,5 +1,27 @@
+# Microsoft
+
+# Oil & Gas
+
+![alt text](https://github.com/sysgain/Oil-Gas/raw/master/images/oil%26gas-userguide.png)
+
+**Table of Contents** 
+
+- [1 User Guide](#1-user-guide)
+- [2 Running Modbus Simulator](#2-running-modbus-simulator)
+    - [2.1 Check Modbus Logs](#21-check-modbus-logs)
+- [3 Verify Data in Azure SQL Database](#3-verify-data-in-azure-sql-database)
+    - [3.1 Login to the SQL server to check the data](#31-login-to-the-sql-server-to-check-the-data)
+    - [3.2 Login to Edge SQL Container Server to check the data](#32-Login-to-edge-sql-container-server-to-check-the-data)
+- [4 Configuring Power BI](#4-configuring-power-bi)
+    - [4.1 Download Power Bi Desktop app](#41-download-power-bi-desktop-app)
+    - [4.2 Download dynoCardVisuals.pbiviz](#42-download-dynocardvisuals.pbiviz)
+    - [4.3 Import DynoCard custom from visuals](#43-import-dynoCard-custom-from-visuals)
+    - [4.4 Generating and publishing Power BI reports](#44-generating-and-publishing-power-bi-reports)
+    - [4.5 Power BI report](#45-power-bi-report)
+
 ## 1. User Guide
-This Document explains how to use the solution. The document explains about how to generate data from Simulator and how to verify output of the project.
+
+This Document explains how to use the Dyno Card solution, specifically it explains  generate data from the Simulator and how to verify the output of the project/solution.
 
 ## 2.Running Modbus Simulator
 
@@ -13,7 +35,7 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/72.png)
 
-4. Open **Remote Desktop Connection** in your local computer and **paste** the copied **dynocardVM** Public IP address.
+4. Open **Remote Desktop Connection** on your local computer and **paste** the copied **dynocardVM** Public IP address.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/73.png)
 
@@ -23,7 +45,7 @@ This Document explains how to use the solution. The document explains about how 
 
    Password: **Password@1234**
 
-6. Then Click **Ok**
+6. Click **Ok**
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/74.png)
 
@@ -31,7 +53,7 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/75.png)
 
-8. It should open the dynocardVM and check the downloaded software.
+8. It should open the dynocardVM. Open a Windows Explorer window and check to make sure the downloaded software is present.
 
 **Note**: Path to check the downloaded Softwares is “C:\”   (Click on **This PC** and click **C** drive) 
 
@@ -39,11 +61,11 @@ This Document explains how to use the solution. The document explains about how 
 
 **Note**:  Before Running the Modbus Simulator, you need to **stop** the **Windows Firewall**.
 
-9. Go to **Control panel** -> **Network and Internet** -> **Network and Sharing Center**  window then click **Windows Firewall** which is located at the left bottom of the pane
+9. Go to **Control panel** -> **Network and Internet** -> **Network and Sharing Center**  window and then click on **Windows Firewall** which is located in the left bottom of the pane.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/77.png)
 
-10. Then click **Turn Windows Firewall on or off**, which is located at the left side Menu bar.
+10. Click **Turn Windows Firewall on or off**, which is located in the left side Menu bar.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/78.png)
 
@@ -59,13 +81,13 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/81.png)
 
-14. Now Run the v2 version of **ModRSsim2** simulator by double clicking it.
+14. Run the 2nd version of **ModRSsim2** simulator by double clicking it.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/82.png)
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/83.png)
 
-15. Click on **Animation setting** icon, which is located at right top menu bar.
+15. Click on **Animation setting** icon, which is in the right-side menu bar.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/84.png)
 
@@ -83,15 +105,15 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/89.png)
 
-18. Now Close the v2 simulator window and then open the v1 simulator, which should be installed in the **C:\Program Files (x86)\EmbeddedIntelligence\Mod_RSsim** directory.
+18. Now Close the Simulator window and then open the version 1 of the Simulator, which should be installed in the  **C:\Program Files (x86)\EmbeddedIntelligence\Mod_RSsim** directory.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/90.png)
 
-19. Click on the same **Animation setting** icon, which is located at right top menu bar to verify the DynoCard.vbs script is selected or not.
+19. Click on the same **Animation setting** icon, which is located in right side menu bar to verify the **DynoCard.vbs** script is selected or not.
 
-20. if it’s not selected then Select the **"Training PLC Simulation"**  option and browse the DynoCard.vbs script in downloaded section of the VM.
+20. if it’s not selected, then Select the **"Training PLC Simulation"**  option and browse the **DynoCard.vbs** script in downloaded section of the VM.
 
-21. Now Select **Analog Inputs 300000**  then you can observe the received/sent messages count. Which is highlighted in below screen.
+21. Now Select **Analog Inputs 300000**  then you can observe the received/sent data count which is highlighted in below screen. Data from dynoCardVM will be sent to iotedge device's modbus module.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/91.png)
 
@@ -107,7 +129,7 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/93.png)
 
-3. Now Open  **Putty** and **Paste** the  **Public IP addres** of  **iotEdge** VM at **Host Name (or IP address)** then click **Open**.
+3. Now Open  **Putty** and **Paste** the  **Public IP addres** of  **iotEdge** VM into the **Host Name (or IP address)** box and then click **Open**.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/94.png)
 
@@ -123,23 +145,23 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/96.png)
 
-6. Once login successful. Run the below command for root privilege.
+6. Once login is successful. Run the below command for root privilege.
 
 **sudo -i**
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/97.png)
 
-7. Run the below command to check whether the data is coming from modbus simulator or not.
+7. Run the below command to check whether the data is coming from Modbus simulator or not.
 
 **docker logs modbus**
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/98.png)
 
-8. Modbus container logs show the data that is coming from modbus simulator.
+8. Modbus container logs show the data that is coming from modbus simulator and minimize the screen.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/99.png)
 
-9. Go to **Resource group** -> Click on **iothub26hs3**
+9. 9.	To verify whether all modules on the edge device are running or not, go to **Resource group** -> Click on **iothub26hs3**
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/01.png)
 
@@ -151,7 +173,7 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/03.png)
 
-12. We can see the created modules in device details 
+12. We can see the created **modules** in **device details**
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/04.png)
 
@@ -161,11 +183,13 @@ This Document explains how to use the solution. The document explains about how 
 
 1. Go to **Resource group** -> Click on **db4cards** SQL database and copy the server name.
 
+![alt text](https://github.com/sysgain/Oil-Gas/blob/master/images/oil-a1.png)
+
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/103.png)
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/104.png)
 
-2. Open SQL Server Management studio and paste the server URL.
+2. Download and Install the SQL Server Management Studio on your local machine. Open SQL Server Management studio and past the server URL.
 
 **Credentials:**
 
@@ -173,11 +197,13 @@ This Document explains how to use the solution. The document explains about how 
 
   Password: **Password@1234**
 
+![alt text](https://github.com/sysgain/Oil-Gas/blob/master/images/oil-a2.png)
+
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/105.png)
 
 **Note**: Before login to SQL database you need to add firewall settings.
 
-3. Go to **resource Group** ->click on **oilgasserver26hrs3**.
+3. Go to **Resource Group** ->click on **oilgasserver26hrs3**.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/106.png)
 
@@ -185,11 +211,11 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/107.png)
 
-5. Click **+ Add client IP** to add the client ip address.
+5. Click **+ Add client IP** to add the client IP address.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/108.png)
 
-6. As shown below added the **client ip address** form the **Firewall and virtual networks** and click **save**.
+6. As shown below added the **client ip address** form the **Firewall and virtual networks** and click **Save**.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/109.png)
 
@@ -199,7 +225,7 @@ This Document explains how to use the solution. The document explains about how 
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/110.png)
 
-9. Check the data in each table.
+9. Check the data in each table by running the following SQL Commands.
 
 **select * From [ACTIVE].[CARD_DETAIL]**
 
@@ -231,7 +257,9 @@ This Document explains how to use the solution. The document explains about how 
 
 10. Select data from **[ACTIVE].[DYNO_CARD_ANOMALY_VIEW]**
 
-Right click on [ACTIVE].[DYNO_CARD_ANOMALY_VIEW] --> script view as -->select to -->New Query Editor window.
+To check the data in ACTIVE.DYNO_CARD_ANOMALY View follow the steps below.
+
+Right click on **[ACTIVE].[DYNO_CARD_ANOMALY_VIEW] -->** script view as -->select to -->New Query Editor window.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/117.png)
 
@@ -239,9 +267,9 @@ Right click on [ACTIVE].[DYNO_CARD_ANOMALY_VIEW] --> script view as -->select to
 
 ## 3.2. Login to Edge sql container server to check the data
 
-1. Login to **edge sql Container** using **SQL Server management studio.**
+1. Login to **edge sql Container** using **SQL Server Management Studio.**
 
-2. Copy the Edge VM IP Address:**[104.42.121.3]** and give port **1401**.
+2. Copy the **Edge VM IP Address:[104.42.121.3]** and give port **1401**.
 
 **Credentials:**
 
@@ -283,7 +311,7 @@ Right click on [ACTIVE].[DYNO_CARD_ANOMALY_VIEW] --> script view as -->select to
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/125.png)
 
-4. Select data **from [ACTIVE].[DYNO_CARD_ANOMALY_VIEW]**
+4. Select data from **[ACTIVE].[DYNO_CARD_ANOMALY_VIEW]**
 
 Right click on **[ACTIVE].[DYNO_CARD_ANOMALY_VIEW]** --> script view as -->select to -->New Query Editor window.
 
@@ -294,21 +322,22 @@ Right click on **[ACTIVE].[DYNO_CARD_ANOMALY_VIEW]** --> script view as -->selec
 ## 4.Configuring Power BI
 
 Before configuring Power BI, you need to download and install the power BI Desktop application.
+
 You can perform the below steps in Power BI Desktop:
 
-## 4.1. Download Power Bi Desktop app 
+### 4.1. Download Power Bi Desktop App 
 
 Download Power Bi desktop from below link.
 
 https://www.microsoft.com/en-us/download/details.aspx?id=45331
 
-## 4.2. Download dynoCardVisuals.pbiviz
+### 4.2. Download dynoCardVisuals.pbiviz
 
 Download dynoCardVisuals.pbiviz file from the below link
 
 https://github.com/BlueMetal/iot-edge-dynocard/tree/master/dynoCardVisuals/dist 
 
-## 4.3. Import DynoCard custom from visuals 
+### 4.3. Import DynoCard custom from visuals 
 
 1. Open Power BI Desktop and select the ellipses from the bottom of the Visualizations pane.
 
@@ -328,7 +357,7 @@ https://github.com/BlueMetal/iot-edge-dynocard/tree/master/dynoCardVisuals/dist
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/146.png)
 
-## 4.4. Generating and publishing Power BI reports
+### 4.4. Generating and publishing Power BI reports
 
 1. In the top left-hand side of **Power BI Desktop**, select **'Get Data'** -> **'SQL Server database'** and click on **Connect.**
 
@@ -336,23 +365,34 @@ https://github.com/BlueMetal/iot-edge-dynocard/tree/master/dynoCardVisuals/dist
 
 2. Fill in the **database server** information and click 'OK'. 
 
+To get the database information, go to **Resource group**. 
+
+![alt text](https://github.com/sysgain/Oil-Gas/blob/master/images/oil-a3.png)
+
+Click on **db4cards** database
+
+![alt text](https://github.com/sysgain/Oil-Gas/blob/master/images/oil-a4.png)
+
+Copy the **server** name and **database** name
+
+![alt text](https://github.com/sysgain/Oil-Gas/blob/master/images/oil-a5.png)
+
 •   Server: xxxx.database.windows.net
 
 •   Database: db4cards
 
 •   Database Connectivity Mode: Import
 
-
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/148.png)
 
-3. Select **'Database'** on the left-hand side of the connection window, fill in the database connection information and click **'Connect'.**
+3. Select **'Database'** on the left-hand side of the connection window, fill in the database connection information and click **'Connect'**.
 
     •   Username: <<user name>>
     •   Password: <<password>>
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/149.png)
 
-4. Select **'ACTIVE.DYNO_CARD_ANOMALY_VIEW'** from the navigation list and **click** load.
+4. Select **'ACTIVE.DYNO_CARD_ANOMALY_VIEW'** from the navigation list and **Click** load.
 
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/150.png)
 
@@ -371,3 +411,4 @@ Now reports can be observed like below.
 ![alt text](https://github.com/sysgain/iot-edge-dynocard/blob/master/images/153.png)
 
 
+********************************* END OF DOCUMENT ***************************************
